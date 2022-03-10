@@ -2,8 +2,8 @@ Home
 
 # 나는야 오윤지!
 
-* 하이루
-* 방가방가
+* [17](https://namu.wiki/w/%EC%84%B8%EB%B8%90%ED%8B%B4)
+* [고양이](https://namu.wiki/w/%EA%B3%A0%EC%96%91%EC%9D%B4)
 
 
 # 강원사대부고 정보 테스트 위키에 오신 것을 환영합니다!
