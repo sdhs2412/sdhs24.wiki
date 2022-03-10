@@ -2,7 +2,7 @@ Home
 
 # 나는야 오윤지!
 
-* [17](https://namu.wiki/w/%EC%84%B8%EB%B8%90%ED%8B%B4)
+* [오만과편견](https://namu.wiki/w/%EC%98%A4%EB%A7%8C%EA%B3%BC%20%ED%8E%B8%EA%B2%AC) 
 * [고양이](https://namu.wiki/w/%EA%B3%A0%EC%96%91%EC%9D%B4)
 
 
