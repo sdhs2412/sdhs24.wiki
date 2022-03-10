@@ -5,7 +5,7 @@ Home
 * [오만과편견](https://namu.wiki/w/%EC%98%A4%EB%A7%8C%EA%B3%BC%20%ED%8E%B8%EA%B2%AC) 
 * [고양이](https://namu.wiki/w/%EA%B3%A0%EC%96%91%EC%9D%B4)
 * [여기뿅!저기뿅!](https://www.youtube.com/watch?v=DH1TWorPeuo)
-
+* [CSI:NY](https://namu.wiki/w/CSI%20:%20NY)
 
 # 강원사대부고 정보 테스트 위키에 오신 것을 환영합니다!
 
